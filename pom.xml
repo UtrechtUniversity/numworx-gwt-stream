@@ -34,4 +34,11 @@
           <url>https://maven.pkg.github.com/UtrechtUniversity/numworx-gwt-stream</url>
         </snapshotRepository>
   </distributionManagement>
+  <repositories>
+           <repository>
+              <id>github</id>
+              <name>GitHub Packages</name>
+              <url>https://maven.pkg.github.com/UtrechtUniversity/numworx-gwt-stream</url>
+            </repository>
+  </repositories>
 </project> 
