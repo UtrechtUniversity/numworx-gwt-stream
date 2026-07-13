@@ -5,12 +5,12 @@
   <parent>
     <groupId>nl.numworx.stream</groupId>
     <artifactId>parent</artifactId>
-    <version>1.0.0</version>
+    <version>1.0.1-SNAPSHOT</version>
   </parent>
   <groupId>nl.numworx.stream</groupId>
   <artifactId>stream-core</artifactId>
   <packaging>war</packaging>
-  <version>1.0.0</version>
+  <version>1.0.1-SNAPSHOT</version>
   <name>Stream Core</name>
   <build>
       <finalName>stream</finalName>
